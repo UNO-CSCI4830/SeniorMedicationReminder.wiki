@@ -24,4 +24,38 @@ Completed email notification logic.
 - Complete large chunk of readme/wiki
 - Find someplace to send text messages
 
-
+## 11/10/2026
+- Format: Team Meeting (Zoom)
+### Features worked on / status report
+1. Database implementation (Kevin Hoang) 
+- Store log-in credentials (Andrew Webster)  
+  - Completed user registration 
+    - Prevents duplicate email registration 
+  - Password Security 
+    - Implemented Werkzeug password hashing 
+    - Passwords are not stored as readable plain text 
+    - Login verifies passwords against their stored hashes 
+  - User login 
+    - Users sign in with email and password, the user’s ID and first name are stored in the session 
+  - User logout 
+    - Added a Flask logout route 
+    - Connected the dashboard’s Log Out button 
+    - Logging out clears the session and redirects to login 
+  - Protected pages 
+    - Prevents unauthorized users from accessing protected dashboard features 
+  - User database 
+    - Created a users table 
+    - Stores account information and password hashes 
+    - Enforces unique email addresses 
+  - Medication ownership 
+    - Added a user_id column to the medications table 
+    - Connected medication records to individual accounts 
+    - Updated medication queries to restrict access by user ID 
+- More in-depth account creation (Dor Rin) 
+- email system (Jacob)
+- SMS text system (Jacob)
+- We made to decision to have the users input their drugs themselves.
+### Things to work on
+- Try to move over to using nodemailer for SMS.
+- Account deletion, add phone number, and caregiver email information to main user for reminders
+- login stylings to sync with the rest of the program.

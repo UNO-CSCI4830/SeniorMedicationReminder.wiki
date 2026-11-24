@@ -61,6 +61,7 @@ Completed email notification logic.
 - login stylings to sync with the rest of the program.
 ## 11/17/26
 - Format: Team Meeting (Zoom)
+### Features worked on / status report
 Andrew 
 - improved secure password updates 
 - improved password validation 
@@ -78,7 +79,7 @@ Kevin
 - log out option 
 - password change option in the account settings page. 
 
-What the project still needs 
+### Things to work on 
 
 - Connect email to reminder system 
 - Connect text message to reminder system 

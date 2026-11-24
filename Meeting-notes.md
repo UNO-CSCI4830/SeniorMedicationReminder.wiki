@@ -59,3 +59,30 @@ Completed email notification logic.
 - Try to move over to using nodemailer for SMS.
 - Account deletion, add phone number, and caregiver email information to main user for reminders
 - login stylings to sync with the rest of the program.
+## 11/17/26
+- Format: Team Meeting (Zoom)
+Andrew 
+- improved secure password updates 
+- improved password validation 
+- reorganized the validation checks to follow a more logical order 
+
+Beau 
+- Finished calendar system
+- simplified medication creation system. 
+
+Jacob 
+- polished SMS and NodeMailer, added multiple emails at one time. 
+
+Kevin 
+– Finished account deletion, 
+- log out option 
+- password change option in the account settings page. 
+
+What the project still needs 
+
+- Connect email to reminder system 
+- Connect text message to reminder system 
+- Wiki for this meeting. 
+- Enter phone number during account creation 
+- Medication history 
+- Improve layout for iPhone interface 

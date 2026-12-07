@@ -14,3 +14,5 @@
 | FR15. Accessibility Settings  | 15 | ---- | Done |
 | FR3. Authentication| 3 | ---- | Done |
 | FR2. Calendar  | 2 | ---- | In-Progress|
+
+## Sprint 2

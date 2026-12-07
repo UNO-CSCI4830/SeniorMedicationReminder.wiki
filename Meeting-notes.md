@@ -126,7 +126,8 @@ It was brought up that there was no way for the .js scripts that send emails and
 Meeting was about the final steps needed to meeting dateline. 
 
 ### Things to work on 
-Sprint 2 will be added to the wiki along with meeting notes.
-.js files will be integrated with the project.
-Jacob Will work on updating the wiki.
-Everyone will contribute as much as they can to the final document.
+- Sprint 2 will be added to the wiki along with meeting notes.
+- .js files will be integrated with the project.
+- Jacob Will work on updating the wiki.
+- Everyone will contribute as much as they can to the final document.
+- Meeting on Monday with professor.

@@ -60,6 +60,7 @@ Completed email notification logic.
 - Account deletion, add phone number, and caregiver email information to main user for reminders
 - login stylings to sync with the rest of the program.
 ## 11/17/26
+
 - Format: Team Meeting (Zoom)
 ### Features worked on / status report
 Andrew 
@@ -87,3 +88,45 @@ Kevin
 - Enter phone number during account creation 
 - Medication history 
 - Improve layout for iPhone interface 
+## 11/24/26
+- Format: Team Meeting (Zoom)
+Meeting consisted on dividing the project into parts where we can use Pytest to fulfill our individual assignments.
+
+What we are testing 
+
+Kevin- tested/will test database for Tested signup form submitted into database/Tested SignUp form for missing fields/Tested existing email notification 
+
+Jacob completed tests:
+1. Changing/adding Guardian email 
+2. Changing phone number 
+3. Changing password 
+4. Deleting account 
+
+- Andrew - Entering passwords 
+- Dor - Html routes  
+- Kuh - Html routes
+
+Beau Completed Tests: 
+1. Correct due timestamp based on creation time 
+2. Displaying correct “overdue” text 
+3. Saving medication dose history details 
+4. Upcoming doses aren’t saved to history 
+
+It was brought up that there was no way for the .js scripts that send emails and text messages to read the sqlite3 file. 
+### Things to work on 
+- Further work on nodemailer and twillio 
+- Styling on account settings page to match main page 
+
+# December
+## 12/1/26
+- Format: Team Meeting (Zoom)
+### Features worked on / status report
+- Nodemailer and SMStext now get data from sqlite3.
+
+Meeting was about the final steps needed to meeting dateline. 
+
+### Things to work on 
+Sprint 2 will be added to the wiki along with meeting notes.
+.js files will be integrated with the project.
+Jacob Will work on updating the wiki.
+Everyone will contribute as much as they can to the final document.

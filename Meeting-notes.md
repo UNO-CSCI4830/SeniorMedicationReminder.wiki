@@ -76,9 +76,11 @@ Jacob
 - polished SMS and NodeMailer, added multiple emails at one time. 
 
 Kevin 
-– Finished account deletion, 
+– Finished account deletion 
 - log out option 
-- password change option in the account settings page. 
+- password change option in the account settings page.
+- added phone number change in account settings
+- added option to add caretaker/guardian email in account settings
 
 ### Things to work on 
 

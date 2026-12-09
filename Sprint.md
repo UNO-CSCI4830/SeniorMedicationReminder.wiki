@@ -36,6 +36,7 @@
 - [X] Add I-phone compatibility
 - [X] Add font size
 
+## Features
 | Feature | Issue | PR |    Status   |
 | -------- | -------- | -------- | -------- |
 | FR1. Pill Database | 1 | ---- | Scaled back |

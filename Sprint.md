@@ -23,7 +23,7 @@
 
 ## Goals for medication creation/record
 - [X] Streamline pill creation tool
-- [] Add pill database
+- [ ] Add pill database
 - [X] Add calendar
 - [X] Add medication history table
 

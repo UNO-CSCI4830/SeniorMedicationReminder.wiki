@@ -16,3 +16,17 @@
 | FR2. Calendar  | 2 | ---- | In-Progress|
 
 ## Sprint 2
+
+| Feature | Issue | PR |    Status   |
+| -------- | -------- | -------- | -------- |
+| FR13. Account Deletion| 13 | ---- | Done |
+| FR7. Scalable Text| 7 | ---- | Done |
+| FR15. Accessibility Settings  | 15 | ---- | Done |
+| FR3. Authentication| 3 | ---- | Done |
+| FR2. Calendar  | 2 | ---- | In-Progress|
+| FR2. Calendar  | 2 | ---- | In-Progress|
+| FR2. Calendar  | 2 | ---- | In-Progress|
+| FR2. Calendar  | 2 | ---- | In-Progress|
+| FR2. Calendar  | 2 | ---- | In-Progress|
+| FR2. Calendar  | 2 | ---- | In-Progress|
+| FR2. Calendar  | 2 | ---- | In-Progress|
